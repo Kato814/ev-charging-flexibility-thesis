@@ -2,9 +2,9 @@
 
 ## 既有讨论的可追溯情况
 
-截至 2026-12-01，目标仓库建档前只有初始化 README，当前可核对材料未给出此前讨论的题名、DOI 或纪要。历史讨论书目暂待补录。取得原始记录后，按“论文、讨论日期与出处、当时的判断、待核问题”逐条登记，并标明与下列论文是否重合。
+2026-12-01 建立首版时，仓库中只有初始化 README，可核对的材料中没有此前讨论的题名、DOI 或纪要。首版据此补查了下列四篇原始研究。本轮研究讨论明确指定了九篇文献，按给出的次序登记为 L1–L9。该清单可以追溯到本轮讨论，建档前的书目仍待原始记录补录。
 
-## 本次补充核查的原始研究（2026-12-01）
+## 首版补充核查的四篇原始研究（2026-12-01）
 
 ### 1. 会话数据中能看到哪些充电需求？
 
@@ -30,6 +30,24 @@ Ge Chen、Nima Rashgi Shishvan、Zhaomiao Guo、Junjie Qin（2025），*Quantify
 
 **待核查。** 在县域有功功率上限相同的条件下，改变接入节点与基础负荷分布后，哪些节点电压或支路负载会先达到限值？需要哪些馈线数据才能复算？
 
-## 与候选创新的关系
+## 首版对候选创新的判断（四篇初筛）
 
 上述研究已经分别处理了车群可行域和受网络约束的调度，也有研究将出行灵活性与电网接纳能力一起量化。下一轮检索应沿这些论文的引文和后续引用，优先找同时报告决策时可用信息、逐车交付和节点越限的工作，逐项比较假设、基线与适用范围。四篇初筛文献不足以判定研究空白。[拟验证的问题与比较设计](research-questions.md)
+
+## 本轮讨论明确指定的九篇文献
+
+表中年份取正式卷期。L1、L4 为综述，其分类可用于检索，具体算法和实验结论需追溯到被引原文。各项约束、已确认的重合之处及待核查问题见[逐篇对照矩阵](literature-gap-matrix.md)。
+
+| 编号 | 作者、年份与正式题名 | 与本题直接相关的内容 |
+| --- | --- | --- |
+| L1 | Julia B. Gutiérrez-Lopez、Dominik Möst（2023），[Characterising the flexibility of electric vehicle charging strategies: a systematic review and assessment](https://doi.org/10.1080/01441647.2023.2217519) | 系统综述按充电时刻、持续时间、数量和地点分析策略所提供的灵活性。 |
+| L2 | Simone Striani、Tim Unterluggauer、Peter Bach Andersen、Mattia Marinelli（2024），[Flexibility potential quantification of electric vehicle charging clusters](https://doi.org/10.1016/j.segan.2024.101547) | 依据工作场所会话与站点接入容量，比较尽快充电和在驻留时段内均摊需求两种策略，估算逐小时可延迟电量。仿真使用历史断开时刻与充电需求。 |
+| L3 | Weilun Wang、Lei Wu（2024），[A Semi-Decentralized Real-Time Charging Scheduling Scheme for Large EV Parking Lots Considering Uncertain EV Arrival and Departure](https://doi.org/10.1109/TSG.2024.3422330) | 高斯混合模型描述到离站聚合需求的不确定性。停车场运营方用机会约束滚动估计能量需求，充电器结合车辆离站情景、充电动态与分配到的能量确定功率。 |
+| L4 | Chaoran Si、K.T. Chau、Wei Liu、Yunhe Hou（2025），[Optimal scheduling for electric vehicle charging: A review of methods, technologies, and uncertainty management](https://doi.org/10.1016/j.est.2025.117500) | 综述比较充电方式、协调控制架构与不确定性处理方法，可用于查找未来信息可得程度相近的调度基线。 |
+| L5 | Rahul K. Gupta、Sherif Fahmy、Max Chevron、Riccardo Vasapollo、Enea Figini、Mario Paolone（2025），[Grid-Aware Scheduling and Control of Electric Vehicle Charging Stations for Dispatching Active Distribution Networks: Theory and Experimental Validation](https://doi.org/10.1109/TSG.2025.3526477) | 在含两座充电站、光伏、储能和办公负荷的园区配网，将充电需求场景、日前计划与实时模型预测控制结合，并开展实验验证。 |
+| L6 | Xiaowei Wang、Shengyi Wang、Liang Du、Yue Chen（2025），[Online Hierarchical Aggregate Power Flexibility Characterization of EV Charging Stations With Disaggregation Feasibility Guarantee](https://doi.org/10.1109/TTE.2025.3593904) | 给出站级聚合轨迹可分解至逐车计划、网级功率可分解至满足网络约束方案的保证，并利用已执行的调度指令更新后续灵活性。 |
+| L7 | Arpana Singh、Uma Nangia、M. Rizwan（2026），[Real-time flexibility aware electric vehicle charging scheduling for photovoltaic-integrated distribution networks using fuzzy control](https://doi.org/10.1016/j.segan.2026.102459) | 计及剩余驻留时间、充电需求和变压器裕度，结合光伏与负荷预测，以模糊控制安排充电优先级。 |
+| L8 | Lilit Avetisyan、Zifei Wang、Zhen Hu、Feng Zhou、Shan Bao、Jian Hu（2026），[Workplace EV charging management system: Optimizing for employee convenience and system efficiency](https://doi.org/10.1016/j.trd.2026.105372) | 面向员工即时与预约充电请求，以多目标优化协调使用者偏好、充电设施利用和峰值负荷。 |
+| L9 | Xiaoyuan Yan、Leyan Chen、Zhonghao Zhao（2026），[Integrated scheduling and charging rate control for peak load reduction at electric vehicle charging stations](https://doi.org/10.1016/j.energy.2026.142626) | 联合优化请求时段与充电速率，在站级功率容量和排队条件下比较削峰与等候表现。 |
+
+**L3 和 L5 是评估本课题预测与调度方案时应优先比较的两篇研究。** L3 已将到离站不确定性纳入实时调度，给出了从聚合计划到逐车执行的计算过程。L5 在园区实网同时处理日前充电需求场景、逐车充电动态和实时控制。其电网模型式（7a）约束节点电压，式（7b）约束支路电流，式（7c）约束并网点视在功率。在相同到站信息、车辆需求和馈线工况下，改变离站信息的可用程度或取消站内储能，逐车离站缺电量、节点电压与支路负载会如何变化？须先核对 L3 是否显式建模馈线，以及两篇论文的输入和对照组，再用数据检验这些差异能否成立。[L3 作者机构记录](https://researchwith.stevens.edu/en/publications/a-semi-decentralized-real-time-charging-scheduling-scheme-for-lar/) · [L5 作者机构全文](https://infoscience.epfl.ch/bitstreams/b50e018a-8dec-42c1-a135-638a53f9759c/download)
