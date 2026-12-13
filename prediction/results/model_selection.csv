@@ -1,0 +1,21 @@
+record_type,model,threshold,validation_pinball_h,validation_rows_with_user_quantiles,selected,rule,site,training_rows,training_sessions,validation_rows,validation_sessions
+validation_threshold,user_fallback,1,0.6308454495,57161,0,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",jpl,824512,27215,60315,2509
+validation_threshold,user_fallback,5,0.6315326473,55815,0,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",jpl,824512,27215,60315,2509
+validation_threshold,user_fallback,10,0.6292634708,54249,1,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",jpl,824512,27215,60315,2509
+validation_threshold,user_fallback,20,0.6312527766,51245,0,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",jpl,824512,27215,60315,2509
+model_specification,station_median,,,,1,"rolling strictly completed site history, empirical residual median",jpl,824512,27215,60315,2509
+model_specification,user_median,,,,1,"dated visible identity only, strict completed user history; unavailable remains missing",jpl,824512,27215,60315,2509
+model_specification,station_cond,,,,1,train-only weighted empirical quantiles; elapsed edges 0/.5/1/2/4/6/8/12/24 h; 4h arrival bin; weekend; min 20 sessions per cell; hierarchical backoff,jpl,824512,27215,60315,2509
+model_specification,user_fallback,,,,1,validation-selected min user history with all 3 user quantiles; fallback to station_cond,jpl,824512,27215,60315,2509
+model_specification,lgbm,,,,1,"regression_l1; 96 trees; {'learning_rate': 0.075, 'max_depth': 6, 'num_leaves': 31, 'min_data_in_leaf': 100, 'max_bin': 127, 'deterministic': True, 'force_col_wise': True, 'seed': 20261201, 'verbosity': -1}; threads=4",jpl,824512,27215,60315,2509
+model_specification,lgbm_quantile,,,,1,"separate alpha .1/.5/.9; 96 trees; {'learning_rate': 0.075, 'max_depth': 6, 'num_leaves': 31, 'min_data_in_leaf': 100, 'max_bin': 127, 'deterministic': True, 'force_col_wise': True, 'seed': 20261201, 'verbosity': -1}; nonnegative rearrangement; threads=4",jpl,824512,27215,60315,2509
+validation_threshold,user_fallback,1,0.5804504584,10475,1,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",caltech,712376,28055,12462,977
+validation_threshold,user_fallback,5,0.5927286226,9629,0,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",caltech,712376,28055,12462,977
+validation_threshold,user_fallback,10,0.6052538427,8405,0,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",caltech,712376,28055,12462,977
+validation_threshold,user_fallback,20,0.6175930557,6906,0,"minimum three-quantile mean pinball, sessions equally weighted; exact ties select larger threshold",caltech,712376,28055,12462,977
+model_specification,station_median,,,,1,"rolling strictly completed site history, empirical residual median",caltech,712376,28055,12462,977
+model_specification,user_median,,,,1,"dated visible identity only, strict completed user history; unavailable remains missing",caltech,712376,28055,12462,977
+model_specification,station_cond,,,,1,train-only weighted empirical quantiles; elapsed edges 0/.5/1/2/4/6/8/12/24 h; 4h arrival bin; weekend; min 20 sessions per cell; hierarchical backoff,caltech,712376,28055,12462,977
+model_specification,user_fallback,,,,1,validation-selected min user history with all 3 user quantiles; fallback to station_cond,caltech,712376,28055,12462,977
+model_specification,lgbm,,,,1,"regression_l1; 96 trees; {'learning_rate': 0.075, 'max_depth': 6, 'num_leaves': 31, 'min_data_in_leaf': 100, 'max_bin': 127, 'deterministic': True, 'force_col_wise': True, 'seed': 20261201, 'verbosity': -1}; threads=4",caltech,712376,28055,12462,977
+model_specification,lgbm_quantile,,,,1,"separate alpha .1/.5/.9; 96 trees; {'learning_rate': 0.075, 'max_depth': 6, 'num_leaves': 31, 'min_data_in_leaf': 100, 'max_bin': 127, 'deterministic': True, 'force_col_wise': True, 'seed': 20261201, 'verbosity': -1}; nonnegative rearrangement; threads=4",caltech,712376,28055,12462,977
